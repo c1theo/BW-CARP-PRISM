@@ -1,0 +1,12 @@
+﻿cff-version: 1.2.0
+title: "BW-CARP-PRISM: Pure Clean-Room Native C++20 Cooperative HGS-CARP, Dual-Orientation SWAP*, MAENS Merge-Split, and Split-String Ruin Across ALL 81 Official CARPLIB Benchmarks"
+message: "If you use this software or verified solution certificates, please cite this work."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+repository-code: "https://github.com/c1theo/BW-CARP-PRISM"
+url: "https://bespokeworks.ai"
+license: MIT
+date-released: "2026-12-27"
